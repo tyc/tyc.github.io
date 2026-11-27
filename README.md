@@ -13,13 +13,13 @@ cd site-root
 git init
 git add .
 git commit -m "tyc.github.io root"
-git branch -M main
+git branch -M master
 git remote add origin git@github.com:tyc/tyc.github.io.git
-git push -u origin main
+git push -u origin master
 ```
 
 GitHub Pages for a `tyc.github.io` repo is served at `https://tyc.github.io/` automatically
-(Settings → Pages → Deploy from `main` / root).
+(Settings → Pages → Deploy from `master` / root — this repo's default branch is `master`).
 
 ## Verify in Search Console
 
